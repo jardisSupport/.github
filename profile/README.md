@@ -33,6 +33,6 @@
 
 ## Contracts as the boundary
 
-No framework code enters the domain. `jardisSupport/contract` defines the interfaces; adapters implement them. Framework choice stays free — at the infrastructure boundary, not buried in the application layer. *"Works with any framework."*
+No framework code enters the domain. `jardisSupport/contract` defines the interfaces; adapters implement them. Framework choice stays free — at the infrastructure boundary, not buried in the application layer — a framework, or none at all. *"Works with any framework."*
 
 PHPStan Level 8 · Code Coverage ≥ 80 % · PSR-4/PSR-12 · MIT License
