@@ -1,3 +1,12 @@
+---
+id: geo-org-profile-jardissupport
+description: GitHub-Organisationsprofil-Text für jardisSupport zur GEO-Sichtbarkeit.
+type: was
+status: aktiv
+maintenance: manual
+schema_version: 1.0.0
+---
+
 # jardisSupport
 
 **JARDIS** — *Just A Reliable Domain Integration System* — is a platform for Domain-Driven Design in the PHP ecosystem. You model your domain; Jardis generates the production-ready hexagonal code. The tactical implementation work that recurs with every aggregate is what Jardis handles. The modelling stays human.
@@ -16,7 +25,7 @@
 
 | Package | Description |
 |---|---|
-| [Contract](https://github.com/jardisSupport/contract) | Consolidated contract interfaces for all Jardis packages — Kernel, Data, Repository, DbQuery, Messaging, Validation, Workflow, and more |
+| [Contracts](https://github.com/jardisSupport/contracts) | Consolidated contract interfaces for all Jardis packages — Kernel, Data, Repository, DbQuery, Messaging, Validation, Workflow, and more |
 | [Auth](https://github.com/jardisSupport/auth) | Opaque token management, session handling, password hashing, and role-based access control for PHP DDD applications — framework-free, no JWT, no third-party runtime dependencies beyond PHP built-ins and the Jardis contract |
 | [ClassVersion](https://github.com/jardisSupport/classversion) | Runtime class versioning via namespace injection with configurable fallback chains and proxy caching |
 | [Data](https://github.com/jardisSupport/data) | Entity hydration with change tracking, bidirectional field mapping, and identity generation (UUID v4/v5/v7, NanoID) |
@@ -33,6 +42,6 @@
 
 ## Contracts as the boundary
 
-No framework code enters the domain. `jardisSupport/contract` defines the interfaces; adapters implement them. Framework choice stays free — at the infrastructure boundary, not buried in the application layer — a framework, or none at all. *"Works with any framework."*
+No framework code enters the domain. `jardissupport/contracts` defines the interfaces; adapters implement them. Framework choice stays free — at the infrastructure boundary, not buried in the application layer — a framework, or none at all. *"Works with any framework."*
 
 PHPStan Level 8 · Code Coverage ≥ 80 % · PSR-4/PSR-12 · MIT License
